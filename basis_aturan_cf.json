@@ -1,0 +1,72 @@
+[
+    {
+        "kode": "R1",
+        "klaster": "K1: Literasi Digital Dasar & Kehadiran Daring",
+        "deskripsi": "Status Rintisan (0) AND Belum menggunakan internet (Internet_Usage = 0)",
+        "rekomendasi": "Pelatihan literasi digital dasar, penggunaan smartphone, & pembuatan akun WhatsApp Business/Facebook",
+        "cf_rule": 0.9
+    },
+    {
+        "kode": "R2",
+        "klaster": "K1: Literasi Digital Dasar & Kehadiran Daring",
+        "deskripsi": "Status Rintisan (0) AND Pemasaran masih pasif (Marketing_Effort <= 2)",
+        "rekomendasi": "Workshop fotografi produk kain tenun menggunakan ponsel & pembuatan katalog digital sederhana",
+        "cf_rule": 0.8
+    },
+    {
+        "kode": "R3",
+        "klaster": "K1: Literasi Digital Dasar & Kehadiran Daring",
+        "deskripsi": "Status Rintisan (0) AND Sudah pakai internet (Internet_Usage = 1) namun penjualan stagnan",
+        "rekomendasi": "Pendampingan konversi akun media sosial pribadi menjadi saluran jualan & teknik promosi terarah",
+        "cf_rule": 0.85
+    },
+    {
+        "kode": "R4",
+        "klaster": "K2: Tata Kelola Keuangan & Akses Permodalan",
+        "deskripsi": "Status Rintisan (0) AND Belum melakukan pencatatan keuangan (Financial_Record_Keeping = 0)",
+        "rekomendasi": "Pendampingan pembukuan arus kas sederhana & pemisahan keuangan usaha dari rumah tangga",
+        "cf_rule": 0.85
+    },
+    {
+        "kode": "R5",
+        "klaster": "K2: Tata Kelola Keuangan & Akses Permodalan",
+        "deskripsi": "Status Rintisan (0) AND Modal terbatas (Initial_Capital = 0) AND Belum bermitra (Partnership = 0)",
+        "rekomendasi": "Fasilitasi akses pembiayaan mikro (KUR) & penguatan kelembagaan kelompok/koperasi tenun",
+        "cf_rule": 0.8
+    },
+    {
+        "kode": "R6",
+        "klaster": "K2: Tata Kelola Keuangan & Akses Permodalan",
+        "deskripsi": "Status Siap Digital (1) AND Belum melakukan pencatatan keuangan (Financial_Record_Keeping = 0)",
+        "rekomendasi": "Digitalisasi pencatatan keuangan (aplikasi akuntansi UMKM) & perhitungan HPP kain tenun",
+        "cf_rule": 0.9
+    },
+    {
+        "kode": "R7",
+        "klaster": "K3: Legalitas Usaha & Inkubasi Inovasi Produk",
+        "deskripsi": "Status Siap Digital (1) AND Belum memiliki rencana/legalitas usaha (Business_Plan = 0)",
+        "rekomendasi": "Pendampingan penerbitan Nomor Induk Berusaha (NIB/OSS) & perlindungan HKI motif tenun khas",
+        "cf_rule": 0.9
+    },
+    {
+        "kode": "R8",
+        "klaster": "K3: Legalitas Usaha & Inkubasi Inovasi Produk",
+        "deskripsi": "Pengalaman usaha >= 8 tahun (Industry_Experience >= 8) AND Minim pendampingan (Professional_Advice <= 2)",
+        "rekomendasi": "Inkubasi diversifikasi desain tenun modern & manajemen rantai pasok bahan baku benang",
+        "cf_rule": 0.75
+    },
+    {
+        "kode": "R9",
+        "klaster": "K4: Akselerasi Marketplace & Kemitraan Pasar",
+        "deskripsi": "Status Siap Digital (1) AND Sudah pakai internet (Internet_Usage = 1) AND Pemasaran aktif (Marketing_Effort >= 4)",
+        "rekomendasi": "Akselerasi onboarding ke marketplace nasional (Shopee/Tokopedia) & pelatihan live commerce",
+        "cf_rule": 0.9
+    },
+    {
+        "kode": "R10",
+        "klaster": "K4: Akselerasi Marketplace & Kemitraan Pasar",
+        "deskripsi": "Status Siap Digital (1) AND Belum menjalin kemitraan (Partnership = 0)",
+        "rekomendasi": "Business matching dengan galeri Dekranasda, desainer busana, & gerai oleh-oleh Sultra",
+        "cf_rule": 0.85
+    }
+]

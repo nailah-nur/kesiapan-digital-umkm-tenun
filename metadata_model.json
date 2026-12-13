@@ -1,0 +1,23 @@
+{
+    "fitur": [
+        "Age",
+        "Education",
+        "Initial_Capital",
+        "Financial_Record_Keeping",
+        "Internet_Usage",
+        "Business_Plan",
+        "Marketing_Effort",
+        "Partnership",
+        "Industry_Experience",
+        "Professional_Advice"
+    ],
+    "target": {
+        "0": "Tahap Rintisan",
+        "1": "Siap Digitalisasi"
+    },
+    "model_terpilih_berdasarkan_cv_f1_macro": "XGBoost",
+    "cv_f1_macro_random_forest": 0.8788446398620187,
+    "cv_f1_macro_xgboost": 0.9220914807574137,
+    "random_state": 42,
+    "catatan": "Success Kaggle merupakan target proksi, bukan konstruk kesiapan digital yang identik."
+}
