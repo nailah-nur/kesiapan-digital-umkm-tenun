@@ -20,5 +20,8 @@ Sistem hibrida yang menggabungkan algoritma *Machine Learning* (**XGBoost** & **
 * **Uji Eksternal ($n = 50$):** Akurasi **76,00%** dan **F1-Macro 0,7537**.
 * **Distribusi Klaster Prioritas:** **K4 (54,0%)** Akselerasi Marketplace & Kemitraan, **K1 (32,0%)** Literasi Digital Dasar, **K2 (12,0%)** Keuangan & KUR, dan **K0 (2,0%)** Pemeliharaan Kapasitas.
 
+## 🤖 Pernyataan Penggunaan AI
+
+Dalam pengembangan proyek dan penyusunan dokumentasi ini, teknologi *Artificial Intelligence* (AI) generatif dimanfaatkan sebagai asisten pendukung untuk membantu penulisan kode aplikasi web (`app.py`), *debugging*, penataan struktur repositori, serta penyuntingan bahasa. Seluruh perancangan metodologi penelitian, pengumpulan dan validasi data uji lapangan, perumusan basis aturan sistem pakar (*Forward Chaining & Certainty Factor*), serta analisis hasil evaluasi model sepenuhnya dilakukan dan diverifikasi secara mandiri oleh penulis.
 ---
-**Penyusun:** Nailah Nur Salsabila Salim (E1E125023) — Teknik Informatika, Universitas Halu Oleo
+**Penyusun:** Nailah Nur Salsabila Salim (E1E125023)  Teknik Informatika, Universitas Halu Oleo
